@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De prijs van uitstel — welvaartsanalyse van de Belgische begrotingscrisis (dec. 2026)</title>
+  <meta name="description" content="Interactieve welvaartsverliesanalyse van Vooruits besluit om niet eerder akkoord te gaan met een minder sociaal begrotingsvoorstel, en te wachten op een hypothetisch sociaal akkoord. Met bronnen, formules en gevoeligheidsanalyse.">
+  <meta name="color-scheme" content="light">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2311241f'/%3E%3Cpath d='M14 44 L26 30 L36 36 L50 18' fill='none' stroke='%23e7a94b' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='50' cy='18' r='5' fill='%23e7a94b'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main">Naar de inhoud</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="De prijs van uitstel — naar boven">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 34 34" width="28" height="28"><rect width="34" height="34" rx="9" fill="currentColor"/><path d="M7 24 L13.5 16 L19 19.5 L27 9.5" fill="none" stroke="#e8aa4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="9.5" r="2.8" fill="#e8aa4b"/></svg>
+        </span>
+        <span class="brand-text"><strong>De prijs van uitstel</strong><small>Welvaartsanalyse · dec. 2026</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="#context">Context</a>
+        <a href="#tafel">De tafel</a>
+        <a href="#model">Model</a>
+        <a href="#simulator">Simulator</a>
+        <a href="#verdeling">Verdeling</a>
+        <a href="#vertraging">Vertraging</a>
+        <a href="#onzekerheid">Onzekerheid</a>
+        <a href="#conclusie">Conclusie</a>
+        <a href="#methode">Methode</a>
+        <a href="#bronnen">Bronnen</a>
+      </nav>
+      <div class="header-meta">
+        <span class="pill pill-date"><span class="dot"></span>14 dec 2026 · 20:00 CET</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>Welvaartsverliesanalyse · Belgische begrotingscrisis</p>
+          <h1 id="hero-title">De prijs van <em>uitstel.</em></h1>
+          <p class="hero-lead">Wat kost het om niet eerder “ja” te zeggen tegen een minder sociaal begrotingsakkoord — en te wachten op een hypothetisch akkoord dat wél bij Vooruits sociale wensen past?</p>
+          <p class="hero-intro">Op 12 december 2026 viel de regering-De Wever over de begroting 2027. Vooruit weigerde een laatste tabel die het te weinig sociaal vond; ook MR zei nee. Deze interactieve analyse vertaalt die politieke gok in welvaart: wie wint, wie betaalt, wat kost elke maand uitstel, en hoe groot moet de kans op een sociaal akkoord zijn om die afweging te laten kloppen?</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#simulator">Speel met de aannames <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#methode">Zo werkt het model</a>
+          </div>
+          <ul class="hero-meta" aria-label="Kenmerken van de analyse">
+            <li><strong>11</strong> inkomensgroepen</li>
+            <li><strong>30+</strong> publieke bronnen</li>
+            <li><strong>0</strong> verborgen aannames</li>
+            <li><strong>1</strong> vraag: loont wachten?</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Basisscenario in één oogopslag">
+          <div class="hero-card-top">
+            <span class="chip chip-live"><span class="live-dot"></span>Basisscenario</span>
+            <span class="hero-card-date">14 dec 2026</span>
+          </div>
+          <p class="hero-card-kicker">Verwacht netto welvaartseffect van wachten</p>
+          <p class="hero-big" id="heroExpected">+€ 1,2 mrd</p>
+          <p class="hero-sub" id="heroExpectedSub">ten opzichte van een vroeg akkoord · PV 2027–2036</p>
+          <div class="hero-mini-stats">
+            <div><span>Break-even kans</span><strong id="heroPstar">37%</strong></div>
+            <div><span>Uitstel</span><strong id="heroDelay">3 mnd</strong></div>
+            <div><span>Fiscaal gat</span><strong id="heroGap">€ 1,0 mrd</strong></div>
+          </div>
+          <div class="hero-chart-wrap">
+            <canvas id="heroChart" height="150" aria-label="Verwacht netto welvaartseffect naarmate het uitstel langer duurt"></canvas>
+          </div>
+          <p class="hero-card-note">Lijn: verwacht effect bij 55% kans op een sociaal akkoord. Stip: 3 maanden uitstel. <a href="#simulator">Pas de aannames aan ↓</a></p>
+        </aside>
+      </div>
+      <div class="container hero-bottom reveal">
+        <div class="scroll-cue" aria-hidden="true"><span></span>Scroll voor de analyse</div>
+        <p class="hero-disclaimer">Onafhankelijke, educatieve analyse op basis van publieke bronnen. Geen partijstandpunt, geen officiële overheidsanalyse. Scenario’s zijn contrafactisch; aannames zijn aanpasbaar.</p>
+      </div>
+    </section>
+
+    <!-- ================= KERNBOODSCHAP ================= -->
+    <section class="section section-tight" aria-label="Kernbevindingen">
+      <div class="container">
+        <div class="takeaways reveal">
+          <article class="takeaway">
+            <span class="takeaway-num">01</span>
+            <h3>Elke maand telt — twee keer</h3>
+            <p>Drie maanden uitstel betekent <strong>€1,0 mrd minder besparing in 2027</strong> plus ±<strong>€0,8 mrd welvaartskost</strong> (rente, spread, onzekerheid en de extra sanering later). Het fiscale gat en de welvaartskost zijn niet hetzelfde: de eerste is een financieringsbehoefte, de tweede een echt verlies.</p>
+          </article>
+          <article class="takeaway">
+            <span class="takeaway-num">02</span>
+            <h3>De sociale winst is reëel</h3>
+            <p>€1,0 mrd per jaar aan index-, zorg- en pensioenbescherming komt grotendeels bij lage en middeninkomens. In het basisscenario financiert een extra miljoenairsbijdrage van €1,0 mrd (budgetneutraal) die bescherming; ze komt bij de top 1%: netto <strong>±€18.000 per huishouden per jaar</strong>, tegenover <strong>±€170–€210</strong> winst voor de meeste andere huishoudens. Is die extra bijdrage kleiner, dan verschuift de balans snel richting verlies.</p>
+          </article>
+          <article class="takeaway">
+            <span class="takeaway-num">03</span>
+            <h3>Wachten is een gok</h3>
+            <p>Onder de basisaannames loont wachten als de kans op een sociaal akkoord groter is dan <strong>37%</strong>. Bij 55% kans is het verwachte effect +€1,2 mrd; bij 30% kans slaat het om in een verlies. Wie meer waarde hecht aan herverdeling (hoge ε), ziet wachten sneller lonen; wie puur efficiëntie telt, verliest bijna altijd.</p>
+          </article>
+          <article class="takeaway takeaway-note">
+            <span class="takeaway-num">04</span>
+            <h3>Eén belangrijke nuance</h3>
+            <p>De premisse “Vooruit weigerde” is juist, maar onvolledig: ook <strong>MR</strong> verwierp de laatste tabel (te links, te veel belastingen). De val kwam door een dubbele blokkade. Deze analyse isoleert de Vooruit-beslissing als contrafactische vraag; ze is géén schuldtoewijzing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTEXT ================= -->
+    <section class="section" id="context" aria-labelledby="context-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>01 — Context</p>
+          <h2 id="context-title">Een regering valt niet <em>zomaar.</em></h2>
+          <p class="section-lead">Zes weken onderhandelen, twee ontslagpogingen, één mislukte tafel. De breuk gaat niet over het doel — €10 mrd saneren tegen 2029 — maar over de vraag wie de rekening betaalt en hoe lang je daarvoor wacht.</p>
+        </div>
+
+        <div class="context-grid">
+          <div class="timeline-wrap reveal">
+            <div class="timeline-head">
+              <h3>De weg naar 12 december</h3>
+              <span class="legend"><span class="badge badge-feit">feit</span> gerapporteerd · <span class="badge badge-claim">claim</span> partijstandpunt · <span class="badge badge-aanname">aanname</span> model</span>
+            </div>
+            <ol class="timeline" id="timeline"></ol>
+          </div>
+
+          <aside class="context-side reveal" aria-label="Cijfers en stand van zaken">
+            <div class="side-card side-card-dark">
+              <h3>De stand op 14 december</h3>
+              <ul class="fact-list">
+                <li><span>Regering</span><strong>De Wever I in lopende zaken</strong></li>
+                <li><span>Meerderheid</span><strong>80 / 150 zetels</strong></li>
+                <li><span>Begroting 2027</span><strong>niet goedgekeurd</strong></li>
+                <li><span>Vanaf 1 januari</span><strong>voorlopige twaalfden</strong></li>
+                <li><span>Nog tot 31 dec.</span><strong>17 dagen</strong></li>
+                <li><span>Nog tot 1 jan.</span><strong>18 dagen</strong></li>
+              </ul>
+              <p class="side-note">De deadline is politiek en economisch, niet juridisch absoluut: de regering kan in lopende zaken door. Maar de begroting 2027 en de meerjarenafspraken liggen stil — en de renteklok tikt.</p>
+            </div>
+
+            <div class="side-card">
+              <h3>De cijfers die het debat sturen</h3>
+              <div class="fact-grid">
+                <div class="fact"><span>Tekort 2026 / 2027 / 2028</span><strong>5,2% · 5,5% · 5,7% <small>bbp</small></strong></div>
+                <div class="fact"><span>Schuld 2026 / 2027 / 2028</span><strong>111,2% · 113,4% · 115,8% <small>bbp</small></strong></div>
+                <div class="fact"><span>Federale schuld</span><strong>€586,8 mrd <small>eind nov. 2026</small></strong></div>
+                <div class="fact"><span>Rentelasten federaal 2026</span><strong>±€12,5 mrd</strong></div>
+                <div class="fact"><span>10-jaarsrente OLO</span><strong>4,04% <small>14 dec.</small></strong></div>
+                <div class="fact"><span>Spread vs. Duitsland</span><strong>88–94 bp <small>14 dec.</small></strong></div>
+              </div>
+              <p class="side-note">Bronnen: EC-najaarsprognose (17 nov.) <a class="cite" data-src="ec-autumn"></a>, Debt Agency (nov./dec.) <a class="cite" data-src="debtagency-bulletin,debtagency-plan"></a>, Kamerstukken <a class="cite" data-src="kamer-financiewet"></a>, marktdata 14 dec. <a class="cite" data-src="tijd-rentelasten"></a> Zonder begroting rekent de EC op 5,7% tekort en 115,8% schuld in 2028.</p>
+            </div>
+
+            <blockquote class="quote-card">
+              <p>“We zijn in de regering gestapt met drie lijnen: de koopkracht van de mensen, de zorg beschermen en een extra bijdrage vragen van grote vermogens.”</p>
+              <footer>Conner Rousseau, Vooruit — 14 december 2026</footer>
+            </blockquote>
+
+            <blockquote class="quote-card quote-card-alt">
+              <p>“Mijn ontgoocheling is bijzonder groot. Ik ben ervan overtuigd dat een redelijk compromis mogelijk was, maar de politieke wil ontbrak.”</p>
+              <footer>Bart De Wever, N-VA — 12 december 2026</footer>
+            </blockquote>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DE TAFEL ================= -->
+    <section class="section section-paper" id="tafel" aria-labelledby="tafel-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>02 — Het laatste voorstel</p>
+          <h2 id="tafel-title">Wat stond er <em>precies</em> op tafel?</h2>
+          <p class="section-lead">€10 mrd tegen 2029: €8,5 mrd besparingen en €1,5 mrd nieuwe ontvangsten. Bijna de helft van de besparingen komt uit de zorg. De indexinspanning bedraagt effectief €843 mln; bij de sterkste schouders stond €1,14 mrd, terwijl Vooruit €1,4–1,5 mrd eiste.</p>
+        </div>
+
+        <div class="callout callout-warn reveal">
+          <div class="callout-icon" aria-hidden="true">!</div>
+          <div>
+            <strong>Lees dit eerst: de tabel is niet officieel gepubliceerd.</strong>
+            De gedetailleerde cijfers zijn gereconstrueerd uit De Standaard/GVA/HBVL, Sudinfo, Le Soir, VRT, Vooruit en Kamerstukken. Sommige lijnen overlappen; de som van alle categorieën is niet volledig openbaar. Waar een cijfer een partijclaim is, staat dat erbij. En: ook MR verwierp deze tabel.
+          </div>
+        </div>
+
+        <div class="table-layout">
+          <div class="table-wrap reveal">
+            <div class="measures-table" id="measuresTable" role="table" aria-label="Vergelijking laatste begrotingstabel en sociale eisen"></div>
+            <p class="table-note">Bronnen per rij staan in de tabel. De bedragen voor leerkrachten (€220), kankerpatiënten (€2.000) en langdurig zieken (€1.000–2.000) zijn Vooruit-berekeningen; De Standaard/HBVL bevestigen de remgeld-/VT-verhoging en de eerste-loopbaanjaarregel. Andere partijen betwisten de optelling.</p>
+          </div>
+
+          <aside class="table-side reveal">
+            <div class="chart-card chart-card-compact">
+              <div class="chart-head">
+                <div>
+                  <p class="chart-kicker">Samenstelling</p>
+                  <h3>Waar kwam de €10 mrd vandaan?</h3>
+                </div>
+              </div>
+              <div class="chart-wrap chart-wrap-donut"><canvas id="donutChart" aria-label="Samenstelling van de laatste begrotingstabel: zorg, index, pensioenen, migratie, overige besparingen en nieuwe ontvangsten"></canvas></div>
+              <div class="donut-legend" id="donutLegend"></div>
+              <p class="chart-note">Gereconstrueerd uit persberichten; “overige besparingen” is het saldo van €8,5 mrd na de bekende blokken. De sterke schouders (€1,14 mrd) zitten in de €1,5 mrd ontvangsten.</p>
+            </div>
+
+            <div class="side-card side-card-accent">
+              <h3>De drie lijnen van Vooruit</h3>
+              <ol class="lined-list">
+                <li><span>01</span><div><strong>Index &amp; koopkracht</strong><p>Geen extra jaarlijkse indexering of 12-maandsgemiddelde; indexinspanning max. ±€500 mln.</p></div></li>
+                <li><span>02</span><div><strong>Betaalbare zorg</strong><p>Geen remgeldverhoging €4→€8, geen VT €1→€4, geen versmalling van de VT-groep.</p></div></li>
+                <li><span>03</span><div><strong>Eerlijke bijdrage</strong><p>€1,4–1,5 mrd van de sterkste schouders; Vooruit stelt een miljonairstaks voor (0,30/0,45/0,60%, eerste €1 mln vrij).</p></div></li>
+              </ol>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cases-block reveal">
+          <div class="cases-head">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-rule"></span>Concreet</p>
+              <h3>Wat betekent dit voor mensen?</h3>
+            </div>
+            <p>Zes voorbeelden uit het politieke debat. Ze zijn illustratief, niet representatief voor alle huishoudens; partijclaims zijn als zodanig gemarkeerd.</p>
+          </div>
+          <div class="cases-grid" id="casesGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MODEL ================= -->
+    <section class="section" id="model" aria-labelledby="model-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>03 — Het model</p>
+          <h2 id="model-title">Hoe je een politieke gok <em>waardeert.</em></h2>
+          <p class="section-lead">De analyse vergelijkt drie paden: een vroeg akkoord (A), wachten op een hypothetisch sociaal akkoord (B), en mislukking met verkiezingen of een andere meerderheid (C). De kernvraag is niet “is Vooruit links of rechts?”, maar: hoeveel welvaart wint de samenleving met een socialer akkoord, en hoeveel kost de omweg?</p>
+        </div>
+
+        <div class="model-grid">
+          <div class="model-steps" id="modelSteps"></div>
+          <aside class="model-aside reveal">
+            <div class="side-card side-card-dark">
+              <p class="eyebrow eyebrow-light">De kern in één vergelijking</p>
+              <p class="formula-big">E[ΔW] = p · (PV − C<sub>D</sub>) − (1 − p) · L<sub>fail</sub></p>
+              <p class="formula-explain">De verwachte welvaartswinst van wachten is de kans <em>p</em> op een sociaal akkoord, maal de netto sociale winst <em>PV</em> na vertragingskosten <em>C<sub>D</sub></em>, minus de kans op mislukking maal het faalverlies <em>L<sub>fail</sub></em>.</p>
+              <div class="aside-facts">
+                <div><span>p</span><strong>kans op sociaal akkoord</strong></div>
+                <div><span>PV</span><strong>verdisconteerde sociale winst</strong></div>
+                <div><span>C<sub>D</sub></span><strong>kosten van uitstel</strong></div>
+                <div><span>L<sub>fail</sub></span><strong>verlies bij mislukking</strong></div>
+              </div>
+            </div>
+            <div class="side-card">
+              <h3>Wat zegt de theorie?</h3>
+              <p>Een vaste miljoenairsbijdrage financiert bescherming voor brede groepen: dat is een <strong>herverdeling</strong>. Herverdeling verhoogt de sociale welvaart alleen als de maatschappij een euro bij een laag inkomen zwaarder laat wegen dan bij een hoog inkomen (ε &gt; 0). Daar staat een <strong>efficiëntiekost</strong> tegenover: de taks verstoort gedrag en een resterend gat moet later worden gefinancierd met een MCPF boven 1. En <strong>uitstel</strong> kost rente, spread, onzekerheid en een deel van de eerstejaarsbesparingen.</p>
+              <p class="small">De analyse is een partieel-evenwichtsmodel met expliciete aannames; ze vervangt geen algemeen-evenwichts- of microsimulatiemodel. Ze is wel volledig transparant en reproduceerbaar.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SIMULATOR ================= -->
+    <section class="section section-paper" id="simulator" aria-labelledby="sim-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>04 — Interactieve simulator</p>
+          <h2 id="sim-title">Speel met de <em>aannames.</em></h2>
+          <p class="section-lead">Er is geen objectief “waarheidsgetal”. Kies een preset of verschuif de schuiven. Alles wat je hieronder ziet — de waterval, de break-evenkansen, de verdeling — rekent live mee.</p>
+        </div>
+
+        <div class="sim-layout">
+          <aside class="sim-controls reveal" aria-label="Aannames">
+            <div class="controls-head">
+              <h3>Aannames</h3>
+              <button class="btn-reset" id="resetBtn" type="button" title="Herstel de basiswaarden">Herstel basis</button>
+            </div>
+            <div class="presets" id="presets" role="group" aria-label="Presets"></div>
+            <div id="controls"></div>
+            <div class="controls-foot">
+              <p>Alle bedragen zijn nominaal, in € mrd/jaar tenzij anders vermeld. Veranderingen zijn t.o.v. een vroeg akkoord.</p>
+              <button class="btn-download" id="downloadBtn" type="button">Download huidige aannames (JSON)</button>
+            </div>
+          </aside>
+
+          <div class="sim-results">
+            <div class="result-hero reveal" id="resultHero">
+              <div class="result-hero-main">
+                <p class="eyebrow eyebrow-light"><span class="eyebrow-rule"></span>Verwacht netto welvaartseffect van wachten</p>
+                <p class="result-big" id="outExpected">+€ 1,2 mrd</p>
+                <p class="result-sub" id="outExpectedSub">t.o.v. een vroeg akkoord · PV 2027–2036</p>
+                <p class="verdict" id="outVerdict">Wachten loont onder deze aannames</p>
+              </div>
+              <div class="result-hero-side">
+                <div class="hero-result-stat"><span>Per huishouden / jaar</span><strong id="outPerHH">+€ 26</strong></div>
+                <div class="hero-result-stat"><span>Jaarequivalent</span><strong id="outAnnualEq">+€ 0,13 mrd</strong></div>
+                <div class="hero-result-stat"><span>% bbp</span><strong id="outPctGDP">+0,02%</strong></div>
+              </div>
+            </div>
+
+            <div class="stat-row reveal">
+              <article class="stat-card"><span class="stat-label">Als het lukt</span><strong class="stat-value" id="outSuccess">+€ 4,2 mrd</strong><span class="stat-sub">PV van de sociale winst na uitstel</span></article>
+              <article class="stat-card stat-card-neg"><span class="stat-label">Als het mislukt</span><strong class="stat-value" id="outFailure">−€ 2,5 mrd</strong><span class="stat-sub">faalverlies <span id="outLfailLabel">€2,5 mrd</span></span></article>
+              <article class="stat-card stat-card-accent"><span class="stat-label">Break-even kans</span><strong class="stat-value" id="outPstar">37%</strong><span class="stat-sub">minimum p om te wachten</span></article>
+              <article class="stat-card"><span class="stat-label">Max. uitstel</span><strong class="stat-value" id="outMaxDelay">11 mnd</strong><span class="stat-sub">bij huidige kans p</span></article>
+            </div>
+
+            <div class="chart-grid chart-grid-main reveal">
+              <div class="chart-card chart-card-wide">
+                <div class="chart-head">
+                  <div>
+                    <p class="chart-kicker">Waterval · kansgewogen</p>
+                    <h3>Waar komt het verwachte effect vandaan?</h3>
+                  </div>
+                  <div class="chart-badge" id="waterfallBadge">p = 55%</div>
+                </div>
+                <div class="chart-wrap chart-wrap-waterfall"><canvas id="waterfallChart" aria-label="Waterval van de kansgewogen welvaartseffecten"></canvas></div>
+                <p class="chart-note">Elke balk is een kansgewogen bijdrage aan het verwachte effect (€ mrd PV). De sociale winst is de verdelingsgewogen waarde van index-, zorg- en pensioenbescherming; miljoenairsbijdrage, financiering, efficiëntie, vertraging en faalrisico trekken ervan af. Zweef over de balken voor details.</p>
+              </div>
+            </div>
+
+            <div class="chart-grid chart-grid-2 reveal">
+              <div class="chart-card">
+                <div class="chart-head">
+                  <div>
+                    <p class="chart-kicker">Break-even</p>
+                    <h3>Wanneer loont wachten?</h3>
+                  </div>
+                </div>
+                <div class="chart-wrap chart-wrap-tall"><canvas id="breakEvenDelayChart" aria-label="Verwacht netto welvaartseffect per uitstelmaand voor verschillende kansen"></canvas></div>
+                <p class="chart-note">Verwacht effect (€ mrd PV) naarmate het akkoord langer op zich laat wachten, voor drie kansen: jouw huidige kans, de break-evenkans en een optimistische 80%-kans. De stippellijn is jouw gekozen uitstel.</p>
+              </div>
+              <div class="chart-card">
+                <div class="chart-head">
+                  <div>
+                    <p class="chart-kicker">Gevoeligheid</p>
+                    <h3>Hoeveel kans heb je nodig?</h3>
+                  </div>
+                </div>
+                <div class="chart-wrap chart-wrap-tall"><canvas id="breakEvenProbChart" aria-label="Verwacht netto welvaartseffect per kans op een sociaal akkoord"></canvas></div>
+                <p class="chart-note">Zelfde berekening, nu met de kans op een sociaal akkoord op de horizontale as. Het snijpunt met de nulijn is de break-evenkans p*. Rechts van de stippellijn loont wachten.</p>
+              </div>
+            </div>
+
+            <div class="threshold-row reveal">
+              <article class="threshold-card">
+                <span class="threshold-label">Wat moet waar zijn?</span>
+                <div class="threshold-item"><span>Kans op sociaal akkoord</span><strong id="thrP">≥ 37%</strong></div>
+                <div class="threshold-item"><span>Maximaal uitstel</span><strong id="thrD">≤ 11 maanden</strong></div>
+                <div class="threshold-item"><span>Netto sociale winst</span><strong id="thrG">≥ € 0,32 mrd/jaar</strong></div>
+              </article>
+              <article class="fiscal-card">
+                <span class="threshold-label">Fiscaal gat door uitstel <span class="badge badge-aanname">memo</span></span>
+                <div class="fiscal-grid">
+                  <div><span>Verloren besparing 2027</span><strong id="outFiscalGap">€ 1,0 mrd</strong></div>
+                  <div><span>Per maand</span><strong id="outMonthlyGap">€ 0,33 mrd</strong></div>
+                  <div><span>Welvaartskost per maand</span><strong id="outMonthlyWelfare">€ 0,27 mrd</strong></div>
+                </div>
+                <p class="chart-note">Dit is een financieringsbehoefte, geen welvaartsverlies. De welvaartskost (DWL van compensatie + rente/spread/onzekerheid) zit in de waterval; het gat moet later worden gedicht of via schuld worden gedekt.</p>
+              </article>
+            </div>
+
+            <details class="calc-details reveal">
+              <summary>Zo is dit getal berekend — alle tussenstappen</summary>
+              <div id="calcBreakdown" class="calc-breakdown"></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VERDELING ================= -->
+    <section class="section" id="verdeling" aria-labelledby="verdeling-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>05 — Verdeling</p>
+          <h2 id="verdeling-title">Wie betaalt, wie <em>ontvangt?</em></h2>
+          <p class="section-lead">De miljoenairsbijdrage haalt €1,0 mrd per jaar bij de top 1%. Daar staat €1,0 mrd aan index-, zorg- en pensioenbescherming tegenover, verspreid over de rest van de samenleving. Dat is de morele kern van Vooruits gok — en de reden waarom de welvaartsuitkomst afhangt van hoeveel gewicht je aan herverdeling geeft.</p>
+        </div>
+
+        <div class="flow-strip reveal" id="flowStrip" aria-label="Geldstroom van top 1% naar sociale bescherming"></div>
+
+        <div class="distribution-grid">
+          <div class="chart-card chart-card-wide reveal">
+            <div class="chart-head">
+              <div>
+                <p class="chart-kicker">Incidentie · per inkomensgroep</p>
+                <h3>Netto jaarlijks effect van het sociale akkoord</h3>
+              </div>
+              <div class="segmented" role="group" aria-label="Weergave verdeling">
+                <button type="button" class="seg-btn active" data-view="eur">€ / huishouden</button>
+                <button type="button" class="seg-btn" data-view="pct">% van inkomen</button>
+              </div>
+            </div>
+            <div class="chart-wrap chart-wrap-incidence"><canvas id="incidenceChart" aria-label="Netto jaarlijks effect per inkomensdeciel"></canvas></div>
+            <p class="chart-note">D1 = armste 10%, D10* = 90–99%, top 1% apart. De staven zijn het netto cash-effect (bescherming minus miljoenairsbijdrage en eventuele financiering van een resterend tekort). Ze zijn géén volledige koopkrachtberekening en houden geen rekening met gedragseffecten.</p>
+          </div>
+
+          <aside class="distribution-side reveal">
+            <div class="side-card top1-card">
+              <p class="eyebrow"><span class="eyebrow-rule"></span>De top 1%</p>
+              <p class="top1-big" id="top1PerHH">−€ 17.800</p>
+              <p class="top1-sub">per huishouden per jaar</p>
+              <div class="top1-rows">
+                <div><span>Bijdrage miljoenairsbijdrage</span><strong id="top1Pay">€ 1,00 mrd</strong></div>
+                <div><span>Ontvangen index/zorg/pensioen</span><strong id="top1Receive">€ 0,08 mrd</strong></div>
+                <div><span>Netto bijdrage</span><strong id="top1Net">€ 0,92 mrd</strong></div>
+                <div><span>Aandeel van hun inkomen</span><strong id="top1IncomeShare">±5%</strong></div>
+              </div>
+              <p class="side-note">De top 1% omvat ±52.000 huishoudens. Een gemiddeld miljoenair huishouden in deze groep heeft een besteedbaar inkomen van ruwweg €360.000 per jaar (gekalibreerd model).</p>
+            </div>
+            <div class="side-card">
+              <h3>Merit goods &amp; zorg</h3>
+              <p>Zorgbescherming is geen gewone cash-transfer: ze verzekert mensen tegen grote, onvoorspelbare kosten en heeft een directe gezondheidswaarde. We waarderen €1 zorgbescherming daarom op <strong>1,15×</strong> (instelbaar). Dat is een normatieve keuze; de KCE en WTP/QALY-literatuur geven enkel ruwe ordes van grootte.</p>
+              <p class="small">De indexbescherming is breder en dus minder progressief dan vaak gedacht: ook hogere middeninkomens profiteren. De zorgbescherming is gerichter.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="dist-notes reveal">
+          <div class="note-item"><span class="note-k">Waarom de balken zo vlak zijn</span><p>De miljoenairsbijdrage is sterk geconcentreerd bij de top 1%; de index-, zorg- en pensioenbescherming is breed verspreid. Daardoor winnen bijna alle groepen iets, maar is de winst per huishouden bescheiden (±€170–€210/jaar). De grote herverdeling zit in de top 1%, niet in de middenklasse.</p></div>
+          <div class="note-item"><span class="note-k">Wat de grafiek niet zegt</span><p>Ze meet geen bbp-effect, geen gedragsreacties en geen waarde van overheidsdiensten. Ze gaat uit van een vaste economie en een lineaire incidentie. De echte wereld is rommeliger; gebruik dit als een gestructureerd denkkader, niet als een precisievoorspelling.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VERTRAGING ================= -->
+    <section class="section section-paper" id="vertraging" aria-labelledby="vertraging-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>06 — Vertraging &amp; houdbaarheid</p>
+          <h2 id="vertraging-title">De rekening van <em>wachten.</em></h2>
+          <p class="section-lead">Uitstel is niet gratis. Maatregelen die niet op 1 januari ingaan, brengen maar een deel van het jaar op; ondertussen loopt de overheidsschuld verder op en stijgen de rentelasten. Dit is de minst controversiële kant van de analyse — en toch vaak de meest onderschatte.</p>
+        </div>
+
+        <div class="delay-top">
+          <div class="delay-quote reveal">
+            <blockquote>“Elke maand uitstel van een besparing van 1 miljard euro kost ongeveer 3 miljoen euro rentelast per jaar, en dat elk jaar opnieuw.”</blockquote>
+            <footer>Vincent Van Peteghem (CD&amp;V), minister van Begroting — Kamercommissie Financiën, 9 december 2026 <a class="cite" data-src="vrt-liveblog-rentelasten"></a></footer>
+            <p class="small">Bij een inspanning van €10 mrd komt dat theoretisch neer op ±€30 mln per maand op jaarbasis. Dat is een orde van grootte voor het rentedragende effect, geen exacte kasstroom. In ons model is de eerstejaarsbesparing €4 mrd; het rente-effect is dan evenredig kleiner, maar de DWL van compensatie en de onzekerheid zijn groter.</p>
+          </div>
+          <div class="delay-cards reveal">
+            <article class="mini-metric"><span>Per maand uitstel</span><strong id="delayMonthGap">€ 0,33 mrd</strong><small>minder besparing in 2027</small></article>
+            <article class="mini-metric"><span>Per dag</span><strong id="delayDayGap">±€ 11 mln</strong><small>fiscaal gat</small></article>
+            <article class="mini-metric"><span>Welvaartskost p/mnd</span><strong id="delayMonthWelfare">±€ 0,27 mrd</strong><small>rente, spread, onzekerheid + DWL</small></article>
+            <article class="mini-metric"><span>Per huishouden p/mnd</span><strong id="delayMonthHH">±€ 51</strong><small>welvaartskost</small></article>
+          </div>
+        </div>
+
+        <div class="chart-grid chart-grid-2">
+          <div class="chart-card reveal">
+            <div class="chart-head">
+              <div>
+                <p class="chart-kicker">Uitstelkosten</p>
+                <h3>De prijs loopt op per maand</h3>
+              </div>
+            </div>
+            <div class="chart-wrap chart-wrap-tall"><canvas id="delayCostChart" aria-label="Fiscaal gat en welvaartskost per uitstelmaand, cumulatief"></canvas></div>
+            <p class="chart-note">Cumulatieve bedragen (€ mrd) bij toenemend uitstel. De fiscale gap is een financieringsbehoefte; de welvaartskost = c_D × maanden + (MCPF − 1) × verloren besparingen. De stippellijn markeert jouw gekozen uitstel.</p>
+          </div>
+          <div class="chart-card reveal">
+            <div class="chart-head">
+              <div>
+                <p class="chart-kicker">Houdbaarheid</p>
+                <h3>De rentesneeuwbal is al begonnen</h3>
+              </div>
+            </div>
+            <div class="chart-wrap chart-wrap-tall"><canvas id="interestChart" aria-label="Rentelasten federale overheid 2025 tot 2031"></canvas></div>
+            <p class="chart-note">Rentelasten federale overheid (€ mrd): 2025 €10,8; 2026 ±€12,5; 2027 €13,5; 2028 €15,5; 2029 €17,5; 2031 €22,6–25,9 (projectie). Zelfs zonder nieuwe crisis verdubbelen de rentelasten bijna tegen 2031. Bron: Debt Agency/Kamerstukken; De Tijd. <a class="cite" data-src="debtagency-plan,kamer-financiewet,tijd-rentelasten"></a></p>
+          </div>
+        </div>
+
+        <div class="sustain-strip reveal">
+          <div class="sustain-item"><span>EC-baseline 2026</span><strong>−5,2% bbp</strong><small>tekort</small></div>
+          <div class="sustain-item"><span>EC-baseline 2027</span><strong>−5,5% bbp</strong><small>zonder begroting 2027</small></div>
+          <div class="sustain-item"><span>EC-baseline 2028</span><strong>−5,7% bbp</strong><small>zonder begroting 2027</small></div>
+          <div class="sustain-item"><span>Schuld 2028</span><strong>115,8% bbp</strong><small>zonder bijsturing</small></div>
+          <div class="sustain-item"><span>Voorlopige twaalfden</span><strong>jan.–mrt. 2027</strong><small>1/12 per maand; geen shutdown</small></div>
+        </div>
+        <p class="source-line reveal">Bronnen: EC Autumn Forecast 2026 <a class="cite" data-src="ec-autumn"></a>; Debt Agency <a class="cite" data-src="debtagency-bulletin,debtagency-plan"></a>; Kamerstuk 56K1912/003 <a class="cite" data-src="kamer-financiewet"></a>; De Tijd <a class="cite" data-src="tijd-rentelasten"></a>; NBB <a class="cite" data-src="nbb-slowdown"></a>; VRT <a class="cite" data-src="vrt-liveblog-rentelasten"></a>. Zonder begroting is de EC-baseline 5,7% tekort en 115,8% schuld in 2028. De rentelasten zijn officiële projecties; extra uitstelkosten zijn modelmatig.</p>
+      </div>
+    </section>
+
+    <!-- ================= ONZEKERHEID ================= -->
+    <section class="section" id="onzekerheid" aria-labelledby="onzekerheid-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>07 — Onzekerheid</p>
+          <h2 id="onzekerheid-title">Eén getal is geen <em>antwoord.</em></h2>
+          <p class="section-lead">De toekomst is geen spreadsheet. We laten de belangrijkste onzekere parameters variëren — uitstel, kans, faalverlies, sociale bescherming, MCPF, gedrag — en laten 5.000 mogelijke werelden door het model lopen. Zo zie je niet alleen het gemiddelde, maar ook de staartrisico’s.</p>
+        </div>
+
+        <div class="uncertainty-grid">
+          <div class="chart-card reveal">
+            <div class="chart-head">
+              <div>
+                <p class="chart-kicker">Monte Carlo · 5.000 trekkingen</p>
+                <h3>Verdeling van het verwachte effect</h3>
+              </div>
+              <button class="btn-small" id="mcRunBtn" type="button">Opnieuw trekken</button>
+            </div>
+            <div class="chart-wrap chart-wrap-tall"><canvas id="mcChart" aria-label="Histogram van het verwachte netto welvaartseffect over 5.000 simulaties"></canvas></div>
+            <p class="chart-note">Histogram van het verwachte effect (€ mrd PV). Groen = wachten loont; rood = verlies. De stippellijn is de mediaan; de donkere band toont het 90%-interval. Normatieve parameters (ε, r_s) blijven op jouw gekozen waarde; de onzekere parameters variëren binnen plausibele banden.</p>
+          </div>
+          <div class="mc-stats reveal" id="mcStats"></div>
+        </div>
+
+        <div class="chart-grid chart-grid-tornado">
+          <div class="chart-card reveal">
+            <div class="chart-head">
+              <div>
+                <p class="chart-kicker">Tornado</p>
+                <h3>Wat drijft de uitkomst het meest?</h3>
+              </div>
+            </div>
+            <div class="chart-wrap chart-wrap-tornado"><canvas id="tornadoChart" aria-label="Tornadodiagram van de gevoeligheid van het verwachte effect voor parameters"></canvas></div>
+            <p class="chart-note">Elke balk toont hoe ver het verwachte effect beweegt als één parameter naar de lage of hoge waarde in het bereik gaat, terwijl de rest constant blijft. De grootste hefbomen bovenaan: de kans op een akkoord, de miljoenairsbijdrage en de ongelijkheidsaversie.</p>
+          </div>
+          <div class="side-card side-card-dark reveal">
+            <p class="eyebrow eyebrow-light">Wat de ruis ons leert</p>
+            <h3>De uitkomst is een mening over de toekomst</h3>
+            <p>Onder de basisaannames is de kans dat wachten beter uitdraait dan een vroeg akkoord <strong id="mcProbInline">±75%</strong>. Maar de staart is reëel: in ruwweg <strong id="mcLossInline">±10%</strong> van de simulaties is het verlies groter dan €1 mrd. Wie zekerheid wil, kiest voor het vroege akkoord; wie herverdeling zwaar weegt en gelooft in een snelle doorstart, kiest voor wachten.</p>
+            <p class="small">De simulatie is een gevoeligheidsinstrument, geen kansrekening over de echte wereld. De “kansen” zijn door de gebruiker gekozen aannames; er bestaat geen gepubliceerde scenariopeiling.</p>
+            <a class="btn btn-ghost btn-light" href="#methode">Bekijk alle aannames <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONCLUSIE ================= -->
+    <section class="section section-conclusion" id="conclusie" aria-labelledby="conclusie-title">
+      <div class="container">
+        <div class="conclusion-grid">
+          <div class="conclusion-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-rule"></span>Tussenbalans</p>
+            <h2 id="conclusie-title">Wachten is geen <em>vanzelfsprekendheid.</em></h2>
+            <p class="section-lead">Onder de basisaannames — drie maanden uitstel, 55% kans op een sociaal akkoord, €1 mrd jaarlijkse sociale bescherming, €1 mrd extra miljoenairsbijdrage (budgetneutraal) en een ongelijkheidsaversie van 1 — levert wachten een bescheiden positief verwacht effect op: +€1,2 mrd contante waarde, of ±€26 per huishouden per jaar. Maar dat cijfer is geen verdict.</p>
+            <p>De prijs van uitstel is reëel: <strong>€0,8 mrd welvaartskost</strong> en een <strong>fiscaal gat van €1,0 mrd</strong> na drie maanden. De break-evenkans bedraagt <strong>37%</strong>. Zakt de kans onder die drempel, of loopt het uitstel op tot meer dan elf maanden, dan slaat het teken om. Wie puur efficiëntie telt (ε = 0), ziet wachten altijd verliezen (−€2,8 mrd); wie herverdeling zwaar weegt, ziet de balans sneller naar wachten kantelen (+€1,6 mrd bij ε = 1,5).</p>
+            <p>De politieke realiteit is bovendien weerbarstiger dan het model: een sociaal akkoord moet ook <strong>MR</strong> over de streep trekken, en de kans daarop is een inschatting, geen peiling. En de financiering is een tweede hefboom: gaat de miljoenairsbijdrage het bestaande pakket van €1,14 mrd <em>vervangen</em> in plaats van aanvullen, dan is de extra opbrengst eerder €0,3–0,4 mrd en wordt wachten zelfs bij zekerheid verlieslatend. De analyse maakt vooral één ding duidelijk: de vraag is niet of Vooruit “gelijk had”, maar of de kans op een snelle, socialere doorstart groot genoeg is om de rekening van het wachten te dragen — en hoeveel waarde de samenleving hecht aan de bescherming van de mensen die anders de rekening betalen.</p>
+            <div class="conclusion-cta">
+              <a class="btn btn-primary" href="#simulator">Verander de aannames <span aria-hidden="true">↑</span></a>
+              <a class="btn btn-ghost" href="#methode">Lees de beperkingen</a>
+            </div>
+          </div>
+          <aside class="conclusion-side reveal">
+            <div class="side-card side-card-dark">
+              <p class="eyebrow eyebrow-light">Drie lessen</p>
+              <ol class="lesson-list">
+                <li><span>01</span><div><strong>De maand is de duurste eenheid.</strong><p>Elke maand uitstel kost ±€0,33 mrd aan verloren besparing en ±€0,27 mrd aan welvaart. Drie maanden: €1,0 mrd gat + €0,8 mrd welvaartskost.</p></div></li>
+                <li><span>02</span><div><strong>Verdelingsgewichten zijn de echte twist.</strong><p>Bij ε = 0 verliest wachten altijd; bij ε = 1 is het verwachte effect +€1,2 mrd; bij ε = 1,5 +€1,6 mrd. Dat is een normatieve keuze, geen economische wet.</p></div></li>
+                <li><span>03</span><div><strong>De vergeten sleutel is MR.</strong><p>Een sociaal akkoord moet ook de liberalen overtuigen. Hoe kleiner die kans, hoe dichter de break-evenkans bij de werkelijkheid komt — of erboven.</p></div></li>
+              </ol>
+            </div>
+            <div class="side-card">
+              <h3>Wat dit niet betekent</h3>
+              <p class="small">Dit is geen stemadvies en geen bewijs dat Vooruit “gelijk” of “ongelijk” had. Het is een gestructureerde afweging van twee onzekere paden, met expliciete normatieve keuzes. De echte wereld heeft meer actoren, meer maatregelen en meer ruis dan dit model. Gebruik het om de juiste vragen te stellen, niet om een politiek vonnis te vellen.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= METHODE ================= -->
+    <section class="section section-paper" id="methode" aria-labelledby="methode-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>08 — Methode &amp; aannames</p>
+          <h2 id="methode-title">Transparant tot in de <em>aannames.</em></h2>
+          <p class="section-lead">Elke uitkomst op deze site valt terug te herleiden tot een formule, een parameter en een bron. Hieronder staan de formules, de instelbare parameters, de vaste feiten en de beperkingen. De aannames kun je downloaden en zelf narekenen.</p>
+        </div>
+
+        <div class="method-grid">
+          <div class="method-steps reveal" id="methodSteps"></div>
+          <aside class="method-side reveal">
+            <div class="side-card">
+              <h3>Feit, claim of aanname?</h3>
+              <ul class="legend-list">
+                <li><span class="badge badge-feit">feit</span><p>Geverifieerd in officiële documenten of betrouwbare mediaverslaggeving.</p></li>
+                <li><span class="badge badge-claim">claim</span><p>Partijberekening of politiek standpunt; niet onafhankelijk bevestigd.</p></li>
+                <li><span class="badge badge-aanname">aanname</span><p>Modelkeuze of inschatting; aanpasbaar in de simulator.</p></li>
+                <li><span class="badge badge-normatief">normatief</span><p>Waardeoordeel (ε, disconteringsvoet, zorgwaarde); geen feit.</p></li>
+              </ul>
+            </div>
+            <div class="side-card side-card-accent">
+              <h3>Download &amp; reproduceer</h3>
+              <p class="small">De huidige simulatorinstellingen en alle vaste parameters kun je als JSON downloaden. Het model zelf staat in <code>assets/js/model.js</code> en is zonder dependencies na te rekenen.</p>
+              <button class="btn-download" id="downloadBtn2" type="button">Download aannames (JSON)</button>
+            </div>
+          </aside>
+        </div>
+
+        <div class="params-block reveal">
+          <div class="params-head">
+            <h3>Instelbare parameters</h3>
+            <p>De kolom “nu” toont de waarde in jouw huidige simulator. De range is de band waarbinnen de slider werkt. Type: feit, claim, aanname of normatief.</p>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="paramTable">
+              <thead><tr><th>Parameter</th><th>Nu</th><th>Range</th><th>Type</th><th>Onderbouwing</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="params-block reveal">
+          <div class="params-head">
+            <h3>Vaste parameters &amp; kalibratie</h3>
+            <p>Deze waarden liggen vast in het model en zijn niet via de slider aanpasbaar; ze zijn wel transparant en gedocumenteerd.</p>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="fixedTable">
+              <thead><tr><th>Parameter</th><th>Waarde</th><th>Bron / onderbouwing</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <details class="calc-details reveal glossary-details">
+          <summary>Begrippenlijst — wat bedoelen we met welvaart, PV, MCPF, ε?</summary>
+          <div class="table-scroll" style="border:0;border-radius:0;box-shadow:none;margin-top:4px">
+            <table class="data-table" id="glossaryTable">
+              <thead><tr><th style="width:170px">Begrip</th><th>Definitie</th></tr></thead>
+              <tbody id="glossaryBody"></tbody>
+            </table>
+          </div>
+        </details>
+
+        <div class="caveats-block reveal">
+          <div class="caveats-head">
+            <p class="eyebrow"><span class="eyebrow-rule"></span>Lees dit als een kritische burger</p>
+            <h3>Beperkingen &amp; normatieve keuzes</h3>
+          </div>
+          <div class="caveats-grid" id="caveatsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BRONNEN ================= -->
+    <section class="section" id="bronnen" aria-labelledby="bronnen-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>09 — Bronnen</p>
+          <h2 id="bronnen-title">Waar komt dit <em>vandaan?</em></h2>
+          <p class="section-lead">Alle cijfers, citaten en maatregelen zijn verzameld uit publieke bronnen op 14 december 2026. Waar bronnen paywall of niet-officieel zijn, staat dat vermeld. Partijbronnen zijn als claim gemarkeerd.</p>
+        </div>
+        <div class="sources-controls reveal">
+          <div class="source-filters" id="sourceFilters" role="group" aria-label="Filter bronnen"></div>
+          <span class="source-count" id="sourceCount"></span>
+        </div>
+        <div class="sources-grid" id="sourcesList"></div>
+        <div class="source-note-box reveal">
+          <p><strong>Methodologische noot bij de bronnen.</strong> De gedetailleerde begrotingstabellen zijn niet officieel vrijgegeven. De reconstructie in De Standaard/GVA/HBVL (14 december 2026) is gekruist met Sudinfo, Le Soir, VRT, Vooruit en Kamerstukken. Cijfers kunnen afwijken van het definitieve ontwerp; de bedragen voor individuele gevallen (leerkracht, kankerpatiënt, langdurig zieke) zijn partijberekeningen en niet onafhankelijk bevestigd.</p>
+          <p><strong>Hoe citaten werken.</strong> In de tekst verwijzen kleine voetnootnummers naar de bronnen hierboven. Klik op een nummer om naar de bron te springen. Alle externe links openen in een nieuw tabblad.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 34 34" width="30" height="30"><rect width="34" height="34" rx="9" fill="currentColor"/><path d="M7 24 L13.5 16 L19 19.5 L27 9.5" fill="none" stroke="#e8aa4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="9.5" r="2.8" fill="#e8aa4b"/></svg></span>
+        <div><strong>De prijs van uitstel</strong><span>Welvaartsanalyse van de Belgische begrotingscrisis · 14 december 2026</span></div>
+      </div>
+      <p class="footer-disclaimer">Onafhankelijke, educatieve analyse op basis van publieke bronnen. Geen partijstandpunt, geen officiële overheidsanalyse, geen beleggingsadvies. Scenario’s zijn contrafactisch; aannames zijn aanpasbaar. Alle fouten zijn de onze.</p>
+      <div class="footer-links">
+        <a href="#top">Terug naar boven ↑</a>
+        <a href="#methode">Methode</a>
+        <a href="#bronnen">Bronnen</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>Gemaakt voor Thibaud · Applied Welfare Economics</span>
+      <span>Data cutoff: 14 dec 2026, 20:00 CET · Versie 1.0</span>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/chart.umd.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/model.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

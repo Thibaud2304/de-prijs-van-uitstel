@@ -1,0 +1,540 @@
+[
+  {
+    "key": "vrt-liveblog-ontslag",
+    "group": "Politiek & tijdlijn",
+    "outlet": "VRT NWS",
+    "date": "12–14 dec 2026",
+    "type": "feit",
+    "title": "Liveblog: Koning aanvaardt ontslag van regering-De Wever",
+    "url": "https://www.vrt.be/vrtnws/nl/liveblog/koning-aanvaardt-ontslag-van-regeringde-wever~1796023339820/"
+  },
+  {
+    "key": "vrt-liveblog-rentelasten",
+    "group": "Politiek & tijdlijn",
+    "outlet": "VRT NWS",
+    "date": "9–13 dec 2026",
+    "type": "feit",
+    "title": "Liveblog: Van Peteghem — “Elke maand uitstel begrotingsakkoord kost 30 miljoen aan rentelasten”",
+    "url": "https://www.vrt.be/vrtnws/nl/liveblog/vicepremiers-jambon-en-prevot-denken-aan-doorstart-van-regering~1796023339820/"
+  },
+  {
+    "key": "vrt-interview-rousseau",
+    "group": "Politiek & tijdlijn",
+    "outlet": "VRT NWS",
+    "date": "14 dec 2026",
+    "type": "feit",
+    "title": "Is een doorstart met Vooruit mogelijk? 5 grote vragen aan Conner Rousseau",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/interview-conner-rousseau-vooruit-begroting-doorstart-regering-d/"
+  },
+  {
+    "key": "vrt-de-wever-ii",
+    "group": "Politiek & tijdlijn",
+    "outlet": "VRT NWS",
+    "date": "12 dec 2026",
+    "type": "feit",
+    "title": "Regeringspartijen denken aan “De Wever II”: “Alsof het zo eenvoudig is”",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/12/12/regering-bart-de-wever-ii-terzake/"
+  },
+  {
+    "key": "vrt-13-miljard",
+    "group": "Politiek & tijdlijn",
+    "outlet": "VRT NWS",
+    "date": "25 nov 2026",
+    "type": "feit",
+    "title": "Waarom de regering nu 13 miljard euro zoekt in plaats van 10 miljard euro",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/waarom-de-federale-regering-plots-13-miljard-euro-in-plaats-van/"
+  },
+  {
+    "key": "vrt-alleen-tegen-vooruit",
+    "group": "Politiek & tijdlijn",
+    "outlet": "VRT NWS",
+    "date": "15 nov 2026",
+    "type": "analyse",
+    "title": "Allen tegen Vooruit, Vooruit tegen allen",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/11/15/alleen-tegen-vooruit-vooruit-tegen-allen.consumer/"
+  },
+  {
+    "key": "nos-ontslag",
+    "group": "Politiek & tijdlijn",
+    "outlet": "NOS",
+    "date": "12 dec 2026",
+    "type": "feit",
+    "title": "Belgische premier De Wever gaat weer ontslag aanbieden aan koning",
+    "url": "https://nos.nl/artikel/2643470-belgische-premier-de-wever-gaat-weer-ontslag-aanbieden-aan-koning"
+  },
+  {
+    "key": "rtbf-verantwoordelijkheid",
+    "group": "Politiek & tijdlijn",
+    "outlet": "RTBF Actus",
+    "date": "12 dec 2026",
+    "type": "analyse",
+    "title": "Vooruit, le MR, Bart De Wever ou toute la coalition : qui est responsable de la chute du gouvernement fédéral ?",
+    "url": "https://www.rtbf.be/article/vooruit-le-mr-bart-de-wever-ou-toute-la-coalition-qui-est-responsable-de-la-chute-du-gouvernement-federal-11829191"
+  },
+  {
+    "key": "rtbf-scenarios",
+    "group": "Politiek & tijdlijn",
+    "outlet": "RTBF Actus",
+    "date": "12 dec 2026",
+    "type": "analyse",
+    "title": "Chute du gouvernement fédéral : existe-t-il des alternatives à de nouvelles élections ?",
+    "url": "https://beta.rtbf.be/article/chute-du-gouvernement-federal-entree-au-gouvernement-d-anders-ou-du-ps-nouvelles-elections-que-peut-il-se-passer-ensuite-11829173"
+  },
+  {
+    "key": "rtbf-arizona-resusciter",
+    "group": "Politiek & tijdlijn",
+    "outlet": "RTBF Actus",
+    "date": "13 dec 2026",
+    "type": "analyse",
+    "title": "L’Arizona cherche à ressusciter, l’opposition au balcon",
+    "url": "https://beta.rtbf.be/article/l-arizona-cherche-a-ressusciter-l-opposition-au-balcon-11829557"
+  },
+  {
+    "key": "moustique-rousseau",
+    "group": "Politiek & tijdlijn",
+    "outlet": "Moustique",
+    "date": "14 dec 2026",
+    "type": "feit",
+    "title": "“Dans une démocratie, c’est possible qu’il y ait de temps en temps des élections”, ironise Conner Rousseau",
+    "url": "https://www.moustique.be/notre-epoque/les-infos/2026/12/14/dans-une-democratie-cest-possible-quil-y-ait-de-temps-en-temps-des-elections-ironise-conner-rousseau-suite-a-la-chute-du-gouvernement-B3MZXXJK5NFUZOKBYYWEIPQ7G4/"
+  },
+  {
+    "key": "vooruit-14dec",
+    "group": "Politiek & tijdlijn",
+    "outlet": "Vooruit",
+    "date": "14 dec 2026",
+    "type": "claim",
+    "title": "Conner Rousseau na ontslag van regering: “Gewone mensen of miljonairs? Wie betaalt de rekening?”",
+    "url": "https://nieuws.vooruit.org/conner_rousseau_na_ontslag_van_regering_gewone_mensen_of_miljonairs_wie_betaalt_de_rekening_daar_is_het_ons_altijd_om_te_doen_geweest"
+  },
+  {
+    "key": "brf-poll",
+    "group": "Politiek & tijdlijn",
+    "outlet": "BRF / HLN-VTM",
+    "date": "14 dec 2026",
+    "type": "data",
+    "title": "Flitspeiling: 46–47% wijst Vooruit als hoofdverantwoordelijke aan; 71% verwijt De Wever zijn ontslag niet",
+    "url": "https://brf.be/national/2133306/"
+  },
+  {
+    "key": "vrt-noodbegroting",
+    "group": "Politiek & tijdlijn",
+    "outlet": "VRT NWS",
+    "date": "2 nov 2026",
+    "type": "feit",
+    "title": "Koning houdt ontslag premier in beraad: “Onderdeel van ritueel om druk op partijen op te drijven”",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/11/02/koning-houd-ontslag-premier-in-beraad-onderdeel-van-ritueel-om"
+  },
+  {
+    "key": "vrt-10-15",
+    "group": "Politiek & tijdlijn",
+    "outlet": "VRT NWS",
+    "date": "15 okt 2026",
+    "type": "feit",
+    "title": "Nieuw begrotingsvoorstel zonder btw-hervorming: “MR wint, Vooruit verliest”",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/10/15/nieuw-begrotingsvoorstel-zonder-btw-hervorming-mr-gewonnen-de-o.consumer/"
+  },
+  {
+    "key": "standaard-tabel",
+    "group": "Laatste tabel & eisen",
+    "outlet": "De Standaard",
+    "date": "14 dec 2026",
+    "type": "feit",
+    "title": "Eindelijk onthuld: dit is de tabel waar Vooruit nee op zei en de regering over viel",
+    "url": "https://www.standaard.be/politiek/eindelijk-onthuld-dit-is-de-tabel-waar-vooruit-nee-op-zei-en-de-regering-over-viel/166126480.html",
+    "note": "Paywall; cijfers gekruist met GVA/HBVL, Sudinfo, Vooruit en Kamerstukken."
+  },
+  {
+    "key": "gva-tabel",
+    "group": "Laatste tabel & eisen",
+    "outlet": "GVA / HBVL",
+    "date": "14 dec 2026",
+    "type": "feit",
+    "title": "Eindelijk onthuld: dit is de tabel waar Vooruit nee op zei en de regering over viel",
+    "url": "https://www.gva.be/politiek/eindelijk-onthuld-dit-is-de-tabel-waar-vooruit-nee-op-zei-en-de-regering-over-viel/166149483.html",
+    "note": "Bevat o.a. remgeld huisarts €4→€8, VT €1→€4 en de €1,5 mrd efficiëntiewinst in de zorg."
+  },
+  {
+    "key": "gva-finish",
+    "group": "Laatste tabel & eisen",
+    "outlet": "GVA / Nieuwsblad",
+    "date": "dec 2026",
+    "type": "feit",
+    "title": "De finish is nog niet in zicht: dit zijn de knelpunten waar De Wever nog een oplossing voor moet vinden",
+    "url": "https://www.gva.be/politiek/de-finish-is-nog-niet-in-zicht-dit-zijn-de-knelpunten-waar-de-wever-nog-een-oplossing-voor-moet-vinden/163308175.html",
+    "note": "€8,5 mrd besparingen in de tabel; ongeveer de helft uit gezondheidszorg."
+  },
+  {
+    "key": "sudinfo-vooruit",
+    "group": "Laatste tabel & eisen",
+    "outlet": "Sudinfo",
+    "date": "14 dec 2026",
+    "type": "feit",
+    "title": "Indexation des salaires, consultations médicales, jours fériés : Vooruit dévoile les mesures sur lesquelles les négociations ont achoppé",
+    "url": "https://www.sudinfo.be/id1240968/article/2026-12-14/indexation-des-salaires-consultations-medicales-jours-feries-vooruit-devoile-les",
+    "note": "Index: €529 mln in laatste tabel; drie maatregelen samen €730 mln; €1,385 mrd efficiëntie + indexatie."
+  },
+  {
+    "key": "lesoir-finale",
+    "group": "Laatste tabel & eisen",
+    "outlet": "Le Soir",
+    "date": "12 dec 2026",
+    "type": "analyse",
+    "title": "En direct — Crise au fédéral : Bart De Wever a quitté le Palais",
+    "url": "https://www.lesoir.be/788115/article/2026-12-12/en-direct-crise-au-federal-bart-de-wever-a-quitte-le-palais",
+    "note": "Vooruit weigerde nog €550–600 mln indexbesparing; MR blokkeerde op précompte immobilier en taxe compte-titre."
+  },
+  {
+    "key": "vooruit-miljonairstaks",
+    "group": "Laatste tabel & eisen",
+    "outlet": "Vooruit",
+    "date": "30 nov 2026",
+    "type": "claim",
+    "title": "De miljonairstaks van Vooruit? We leggen het haarfijn uit",
+    "url": "https://nieuws.vooruit.org/vooruit-miljonairstaks-eerlijke-bijdrage-grote-vermogens-rechtvaardig-solidair",
+    "note": "0,30% (€1–2 mln), 0,45% (€2–3 mln), 0,60% (boven €3 mln); eerste €1 mln vrij; per persoon; enkel financieel vermogen; claim €1 mrd/jaar."
+  },
+  {
+    "key": "vrt-11-26-index",
+    "group": "Laatste tabel & eisen",
+    "outlet": "VRT NWS",
+    "date": "26 nov 2026",
+    "type": "feit",
+    "title": "Deze voorstellen over de index waren de druppel voor Vooruit",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/11/26/deze-voorstellen-over-de-index-waren-de-druppel-voor-vooruit/"
+  },
+  {
+    "key": "vrt-11-24-effectentaks",
+    "group": "Laatste tabel & eisen",
+    "outlet": "VRT NWS",
+    "date": "24 nov 2026",
+    "type": "feit",
+    "title": "Van effectentaks naar miljonairstaks: deze aanpassingen liggen op tafel",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/van-effectentaks-naar-miljonairstaks-deze-aanpassingen-liggen.consumer/"
+  },
+  {
+    "key": "kamer-financiewet",
+    "group": "Laatste tabel & eisen",
+    "outlet": "Belgische Kamer",
+    "date": "11 dec 2026",
+    "type": "feit",
+    "title": "Ontwerp van financiewet 2027 — voorlopige twaalfden",
+    "url": "https://www.dekamer.be/FLWB/PDF/56/1912/56K1912003.pdf",
+    "note": "Budgettaire context, voorlopige twaalfden januari–maart 2027, rentelasten en meerjarenprojecties."
+  },
+  {
+    "key": "kamer-begroting-mei",
+    "group": "Laatste tabel & eisen",
+    "outlet": "Belgische Kamer",
+    "date": "22 mei 2026",
+    "type": "feit",
+    "title": "Aanpassing van de federale begroting 2026",
+    "url": "https://www.dekamer.be/doc/FLWB/pdf/56/1469/56K1469002.pdf"
+  },
+  {
+    "key": "solidaris",
+    "group": "Laatste tabel & eisen",
+    "outlet": "Solidaris",
+    "date": "7 okt 2026",
+    "type": "analyse",
+    "title": "Solidaris vraagt de federale regering om andere begrotingskeuzes te maken",
+    "url": "https://corporate.solidaris-vlaanderen.be/persbericht/solidaris-vraagt-de-federale-regering-om-andere-begrotingskeuzes-te-maken",
+    "note": "Zorgbesparingsnota: €1,7 mrd zorg, €750 mln VT, >€1 mrd langdurig zieken; Belgen betalen 21,5% zorgkosten zelf (EU 14,9%)."
+  },
+  {
+    "key": "rtbf-800m",
+    "group": "Laatste tabel & eisen",
+    "outlet": "RTBF Actus",
+    "date": "2 dec 2026",
+    "type": "feit",
+    "title": "L’Arizona doit faire 800 millions d’euros d’économies supplémentaires selon le comité de monitoring",
+    "url": "https://beta.rtbf.be/article/l-arizona-doit-faire-800-millions-d-euros-d-economies-supplementaires-selon-le-comite-de-monitoring-11824274",
+    "note": "Cumulatief gat €8,4 mrd tegen 2029; minimum voor de Europese krijtlijnen."
+  },
+  {
+    "key": "ec-autumn",
+    "group": "Macro, rente & begroting",
+    "outlet": "Europese Commissie",
+    "date": "17 nov 2026",
+    "type": "data",
+    "title": "European Economic Forecast — Autumn 2026 (Institutional Paper 348)",
+    "url": "https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf",
+    "note": "België: tekort 5,2% (2026), 5,5% (2027), 5,7% (2028); schuld 111,2% / 113,4% / 115,8%; bbp €663,3 / 687,4 / 710,6 mrd."
+  },
+  {
+    "key": "ec-belgium",
+    "group": "Macro, rente & begroting",
+    "outlet": "EC-vertegenwoordiging België",
+    "date": "24 nov 2026",
+    "type": "data",
+    "title": "Semestre européen : le bilan économique de la Belgique",
+    "url": "https://belgium.representation.ec.europa.eu/actualites-et-evenements/actualites/semestre-europeen-le-bilan-economique-de-la-belgique-2026-11-24_fr"
+  },
+  {
+    "key": "debtagency-bulletin",
+    "group": "Macro, rente & begroting",
+    "outlet": "Belgian Debt Agency",
+    "date": "dec 2026",
+    "type": "data",
+    "title": "Monthly Bulletin — november 2026",
+    "url": "https://www.debtagency.be/sites/default/files/content/download/files/06-202611-en.pdf",
+    "note": "Federale schuld €586,765 mrd eind nov 2026; gemiddelde rente 2,31%; looptijd 9,98 jaar; herfinancieringsrisico."
+  },
+  {
+    "key": "debtagency-plan",
+    "group": "Macro, rente & begroting",
+    "outlet": "Belgian Debt Agency",
+    "date": "4 dec 2026",
+    "type": "data",
+    "title": "2027 Borrowing Requirements & Funding Plan",
+    "url": "https://www.debtagency.be/sites/default/files/content/download/files/borrowingreq-2027.pdf",
+    "note": "Bruto financieringsbehoefte 2027: €64,74 mrd; netto €32,86 mrd."
+  },
+  {
+    "key": "debtagency-review",
+    "group": "Macro, rente & begroting",
+    "outlet": "Belgian Debt Agency",
+    "date": "2026",
+    "type": "data",
+    "title": "Review 2025 – Outlook 2026",
+    "url": "https://www.debtagency.be/sites/default/files/content/download/files/review_outlook_2025_2026.pdf",
+    "note": "Gemiddelde rente nieuwe langlopende uitgifte 3,12% (2025); 30-jaars OLO hoogste sinds 2011; ratings."
+  },
+  {
+    "key": "oecd-survey",
+    "group": "Macro, rente & begroting",
+    "outlet": "OESO",
+    "date": "nov 2026",
+    "type": "data",
+    "title": "OECD Economic Surveys: Belgium 2026",
+    "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-belgium-2026_e40fe757-en.html",
+    "note": "10-jaarsrente ~3,8% in Q3 2026; impliciete rente 2,3% in 2025; houdbaarheidsdruk."
+  },
+  {
+    "key": "nbb-slowdown",
+    "group": "Macro, rente & begroting",
+    "outlet": "Nationale Bank van België",
+    "date": "9 dec 2026",
+    "type": "data",
+    "title": "De groei van de Belgische economie vertraagt tot 0,2% in het vierde kwartaal van 2026",
+    "url": "https://www.nbb.be/fr/actualites/la-croissance-economique-belge-devrait-ralentir-02-au-quatrieme-trimestre-de-2026",
+    "note": "Zwak consumenten- en ondernemersvertrouwen; voorzichtige investerings- en aanwervingsbeslissingen."
+  },
+  {
+    "key": "allianz-pfi",
+    "group": "Macro, rente & begroting",
+    "outlet": "Allianz Trade",
+    "date": "23 jul 2026",
+    "type": "analyse",
+    "title": "De prijs van politieke kwetsbaarheid in Europa",
+    "url": "https://www.allianz-trade.com/nl_BE/nieuws/laatste-nieuws/prijs-politieke-kwetsbaarheid-europa.html",
+    "note": "Politieke fragiliteit kost België sinds 2022 ~€3 mrd extra rente; +1σ PFI ≈ +27 bp spread."
+  },
+  {
+    "key": "fitch-belga",
+    "group": "Macro, rente & begroting",
+    "outlet": "Belga / Fitch",
+    "date": "21 nov 2026",
+    "type": "feit",
+    "title": "Fitch maintains Belgium’s credit rating despite lack of budget agreement",
+    "url": "https://www.belganewsagency.eu/press-releases/38978/fitch-maintains-belgiums-credit-rating-despite-lack-of-budget-agreement/"
+  },
+  {
+    "key": "tijd-rentelasten",
+    "group": "Macro, rente & begroting",
+    "outlet": "De Tijd",
+    "date": "13 dec 2026",
+    "type": "analyse",
+    "title": "Val of geen val, red die begroting",
+    "url": "https://www.tijd.be/opinie/commentaar/val-of-geen-val-red-die-begroting/10709288.html",
+    "note": "Rentelasten federale overheid ~€12,5 mrd in 2026; rentesneeuwbal risico."
+  },
+  {
+    "key": "statbel-poverty",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "Statbel",
+    "date": "5 feb 2026",
+    "type": "data",
+    "title": "Meer dan 1,9 miljoen Belgen lopen risico op armoede of sociale uitsluiting",
+    "url": "https://statbel.fgov.be/en/news/more-19-million-belgians-are-risk-poverty-or-social-exclusion",
+    "note": "Armoede- of uitsluitingsrisico 16,5% (2025); mediaan besteedbaar inkomen €31.299; armoedegrens alleenstaande €18.780/jaar."
+  },
+  {
+    "key": "indicators-gini",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "indicators.be",
+    "date": "2024",
+    "type": "data",
+    "title": "Inkomensongelijkheid: Gini-index (24,6)",
+    "url": "https://indicators.be/en/i/G10_GIN/Income+inequality:+Gini+index+(i52)"
+  },
+  {
+    "key": "nbb-wealth",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "Nationale Bank van België",
+    "date": "28 sep 2026",
+    "type": "data",
+    "title": "Verdeling van het netto huishoudvermogen — Q1 2026",
+    "url": "https://www.nbb.be/en/statistics/latest-figures/distribution-household-net-wealth-2026q1",
+    "note": "Netto huishoudvermogen €3.145 mrd; top 10% bezit 54,4%; armste 50% 7,7%."
+  },
+  {
+    "key": "nbb-dna",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "Nationale Bank van België",
+    "date": "2025",
+    "type": "data",
+    "title": "Distributional National Accounts — inkomensongelijkheid hoger dan eerder gemeten",
+    "url": "https://www.nbb.be/doc/dq/n/dq3/histo/nnxa22.pdf"
+  },
+  {
+    "key": "cepag-tax",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "CEPAG / Decoster e.a.",
+    "date": "okt 2025",
+    "type": "analyse",
+    "title": "Injustice fiscale : quand les très riches ne paient que 5 % d’impôt",
+    "url": "https://cepag.be/wp-content/uploads/2025/11/Analyse-CEPAG-Octobre-2025-Injustice-fiscale.pdf",
+    "note": "Effectieve totale belastingdruk ~37% (Q1), 43% (Q5) en 23% (top 1%); PIT top 1% ~19%."
+  },
+  {
+    "key": "ugent-gei36",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "UGent — GEI 36",
+    "date": "22 sep 2026",
+    "type": "analyse",
+    "title": "Vermogensbelastingen in België: opbrengsten en gedragseffecten",
+    "url": "https://www.ugent.be/eb/economics/en/research/gei/gei36",
+    "note": "Brede vermogensbelastingvoorstellen: €2,2–11,7 mrd; gedragseffecten 5,6–29,3% erosie."
+  },
+  {
+    "key": "planbureau-wealth",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "Federaal Planbureau",
+    "date": "2024",
+    "type": "analyse",
+    "title": "Estimating the budgetary impact of a top wealth tax",
+    "url": "https://www.plan.be/en/publications/estimating-budgetary-impulse-top-wealth-tax"
+  },
+  {
+    "key": "fpb-pension",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "Federaal Planbureau",
+    "date": "13 apr 2026",
+    "type": "analyse",
+    "title": "De pensioenhervorming remt de stijging van de vergrijzingskosten",
+    "url": "https://www.plan.be/nl/publicaties/de-pensioenhervorming-remt-de-stijging-van-de",
+    "note": "Bruto pensioen nieuwe gepensioneerden in 2070: −15,2% (ambtenaren), −7,2% (werknemers), −3,2% (zelfstandigen); armoederisico 5,9→6,3%."
+  },
+  {
+    "key": "euromod",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "EUROMOD",
+    "date": "2026",
+    "type": "analyse",
+    "title": "EUROMOD Country Report Belgium 2026",
+    "url": "https://euromod-web.jrc.ec.europa.eu/sites/default/files/2026-02/Y16_CR_BE.pdf"
+  },
+  {
+    "key": "riziv-invaliditeit",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "RIZIV",
+    "date": "2025",
+    "type": "data",
+    "title": "Invaliditeit — statistieken",
+    "url": "https://www.riziv.fgov.be/SiteCollectionDocuments/stat_du2025_1_invaliditeit.pdf",
+    "note": "~537.728 langdurig zieken (werknemers/werklozen); bredere definitie ~576.000."
+  },
+  {
+    "key": "vrt-langdurig-zieken",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "VRT NWS",
+    "date": "8 mei 2026",
+    "type": "data",
+    "title": "Cijfers langdurig zieken: 576.000 personen",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/05/08/cijfers-langdurig-zieken-riziv/"
+  },
+  {
+    "key": "statbel-hh",
+    "group": "Verdeling, zorg & inkomen",
+    "outlet": "Statbel",
+    "date": "jan 2025",
+    "type": "data",
+    "title": "België telt 5.199.324 huishoudens",
+    "url": "https://statbel.fgov.be/en/news/belgium-had-36-one-person-households-01-january-2025"
+  },
+  {
+    "key": "ec-mcpf",
+    "group": "Methode & parameters",
+    "outlet": "Europese Commissie",
+    "date": "2013",
+    "type": "methode",
+    "title": "Barrios et al., The marginal cost of public funds in the EU (Taxation Paper 35)",
+    "url": "https://taxation-customs.ec.europa.eu/system/files/2016-09/taxation_paper_35_en.pdf",
+    "note": "MCPF arbeid België ~1,98 (binnenlands) / 2,29 (EU-wijd); EU-gemiddelde 1,90."
+  },
+  {
+    "key": "fpb-mcpf",
+    "group": "Methode & parameters",
+    "outlet": "Federaal Planbureau",
+    "date": "2019",
+    "type": "methode",
+    "title": "Working Paper 09-19 — Marginal cost of public funds",
+    "url": "https://www.plan.be/sites/default/files/documents/WP_201909_11966_EN.pdf",
+    "note": "MCPF is geen natuurconstante; bij geoptimaliseerde belastingen kan ze dicht bij 1 liggen."
+  },
+  {
+    "key": "fpb-discount",
+    "group": "Methode & parameters",
+    "outlet": "Federaal Planbureau",
+    "date": "2022",
+    "type": "methode",
+    "title": "Disconteringsvoeten voor beleidsevaluatie",
+    "url": "https://www.plan.be/sites/default/files/documents/REP_T29_12213_EN.pdf"
+  },
+  {
+    "key": "ec-sdr",
+    "group": "Methode & parameters",
+    "outlet": "Europese Commissie",
+    "date": "2025",
+    "type": "methode",
+    "title": "Social discount rates for EU impact assessment (2025/C 6439)",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025XC06439"
+  },
+  {
+    "key": "kce",
+    "group": "Methode & parameters",
+    "outlet": "KCE",
+    "date": "2021",
+    "type": "methode",
+    "title": "Economische evaluaties in de gezondheidszorg — tweede editie",
+    "url": "https://kce.fgov.be/sites/default/files/2021-11/KCE_183B_evaluations_econimiques_deuxieme_edition_0.pdf"
+  },
+  {
+    "key": "oecd-wealth",
+    "group": "Methode & parameters",
+    "outlet": "OESO",
+    "date": "2018",
+    "type": "methode",
+    "title": "The Role and Design of Net Wealth Taxes in the OECD",
+    "url": "https://www.oecd.org/en/publications/2018/04/the-role-and-design-of-net-wealth-taxes-in-the-oecd_g1g89919.html"
+  },
+  {
+    "key": "julio-yook",
+    "group": "Methode & parameters",
+    "outlet": "Journal of Finance",
+    "date": "2012",
+    "type": "methode",
+    "title": "Julio & Yook, Political Uncertainty and Corporate Investment Cycles",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.2011.01707.x"
+  },
+  {
+    "key": "wtp-qaly",
+    "group": "Methode & parameters",
+    "outlet": "JAMA Network Open",
+    "date": "2025",
+    "type": "methode",
+    "title": "Willingness-to-pay per QALY: overzicht van schattingen",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2842659"
+  }
+]
