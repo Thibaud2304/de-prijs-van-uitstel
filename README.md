@@ -6,9 +6,16 @@ Een interactieve, onafhankelijke analyse van de vraag: *wat kost het dat Vooruit
 
 De website is volledig zelfstandig: open [`index.html`](index.html) in een browser. Er zijn geen externe requests, geen build-stap en geen server nodig. Alle data, grafieken, fonts en code staan lokaal.
 
+**Live website:** [https://thibaud2304.github.io/de-prijs-van-uitstel/](https://thibaud2304.github.io/de-prijs-van-uitstel/)  
+**GitHub-repository:** [https://github.com/Thibaud2304/de-prijs-van-uitstel](https://github.com/Thibaud2304/de-prijs-van-uitstel)
+
 ---
 
 ## Snel starten
+
+**Online:** open de [GitHub Pages-site](https://thibaud2304.github.io/de-prijs-van-uitstel/).
+
+**Lokaal:**
 
 ```bash
 # Optie 1: open direct in de browser
@@ -20,6 +27,10 @@ python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
 Aanbevolen: moderne Chrome, Safari of Firefox. De site is responsive (desktop, tablet, mobiel) en werkt ook met `prefers-reduced-motion`.
+
+### Publicatie
+
+De site staat als statische GitHub Pages-website op de `main`-branch van [Thibaud2304/de-prijs-van-uitstel](https://github.com/Thibaud2304/de-prijs-van-uitstel). Een lege `.nojekyll` zorgt dat GitHub de bestanden zonder Jekyll-bewerking serveert. Na een push naar `main` bouwt GitHub Pages de site automatisch opnieuw (meestal binnen 1–2 minuten).
 
 ---
 
