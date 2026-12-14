@@ -40,9 +40,9 @@
     R: 1.00,           // extra bijdrage grote vermogens (€ mrd/jaar)
     eps: 1.0,          // ongelijkheidsaversie (Atkinson/CRRA)
     MCPF: 1.5,         // marginale kosten van publieke middelen
-    tau: 0.30,         // DWL per euro miljoenairsbijdrage
+    tau: 0.30,         // DWL per euro miljonairsbijdrage
     careValue: 1.15,   // welvaartswaarde van 1 euro zorgbescherming (incl. verzekerings-/QALY-waarde)
-    cD: 0.10,          // overige welvaartskost per uitstelmaand (rente, spread, investeringsonzekerheid)
+    cD: 0.10,          // overige welvaartskosten per uitstelmaand (rente, spread, investeringsonzekerheid)
     Lfail: 2.5,        // faalverlies bij mislukking (PV, € mrd)
     rs: 0.02,          // sociale disconteringsvoet
     T: 10,             // horizon in jaren
@@ -52,27 +52,27 @@
     { key: 'D', label: 'Uitstelmaanden', unit: 'maanden', min: 0, max: 18, step: 1, fmt: 'int', tier: 'kern', type: 'aanname',
       help: 'Aantal maanden dat de 2027-maatregelen later ingaan dan 1 januari 2027 (of dat het akkoord op zich laat wachten). 3 = maatregelen vanaf 1 april 2027.' },
     { key: 'p', label: 'Kans op sociaal akkoord', unit: '%', min: 0.20, max: 0.90, step: 0.01, fmt: 'pct', tier: 'kern', type: 'aanname',
-      help: 'Subjectieve kans dat een sociaal akkoord (index, zorg, miljoenairsbijdrage) binnen de gekozen uitsteltermijn tot stand komt. Er bestaat geen gepubliceerde scenariopeiling.' },
+      help: 'Subjectieve kans dat een sociaal akkoord (index, zorg, miljonairsbijdrage) binnen de gekozen uitsteltermijn tot stand komt. Er bestaat geen gepubliceerde scenariopeiling.' },
     { key: 'S_index', label: 'Indexbescherming', unit: '€ mrd/jaar', min: 0, max: 1.2, step: 0.05, fmt: 'bn', tier: 'kern', type: 'aanname',
       help: 'Hoeveel koopkrachtbescherming het sociale akkoord terugdraait t.o.v. het vroege akkoord. Het politieke geschil over de index bedroeg €0,6–0,7 mrd; default €0,50 mrd.' },
     { key: 'S_care', label: 'Zorgbescherming', unit: '€ mrd/jaar', min: 0, max: 1.5, step: 0.05, fmt: 'bn', tier: 'kern', type: 'aanname',
       help: 'Minder zorgbesparingen / minder remgeld- en VT-verhogingen. Het vroege akkoord beoogde ruim €4 mrd zorgbesparingen; dit is het deel dat het sociale akkoord terugdraait.' },
     { key: 'S_pension', label: 'Pensioenbescherming', unit: '€ mrd/jaar', min: 0, max: 0.4, step: 0.05, fmt: 'bn', tier: 'kern', type: 'aanname',
       help: 'Deel van de pensioenmaatregel (6–12 maanden langer werken voor bijna-gepensioneerden) dat het sociale akkoord terugdraait. Het vroege akkoord mikte op ±€421 mln extra pensioenbesparing.' },
-    { key: 'R', label: 'Extra miljoenairsbijdrage', unit: '€ mrd/jaar', min: 0, max: 1.5, step: 0.05, fmt: 'bn', tier: 'kern', type: 'aanname',
+    { key: 'R', label: 'Extra miljonairsbijdrage', unit: '€ mrd/jaar', min: 0, max: 1.5, step: 0.05, fmt: 'bn', tier: 'kern', type: 'aanname',
       help: 'Extra financiering t.o.v. het vroege akkoord (dat al €1,14 mrd bij de sterkste schouders haalde). Default €1,0 mrd veronderstelt een budgetneutrale verschuiving: €1 mrd minder besparing, €1 mrd meer bijdrage. Is de extra opbrengst maar €0,3–0,4 mrd, dan stijgt de break-evenkans sterk; probeer de preset “Alleen €0,4 mrd extra”.' },
     { key: 'eps', label: 'Ongelijkheidsaversie ε', unit: '', min: 0, max: 2.5, step: 0.05, fmt: 'dec1', tier: 'kern', type: 'normatief',
       help: '0 = puur efficiëntie (een euro telt overal gelijk); 1 = logaritmisch; hoger = sterker gewicht voor lagere inkomens. Dit is een normatieve keuze, geen feit.' },
     { key: 'MCPF', label: 'MCPF (marginale kosten publieke middelen)', unit: '×', min: 1.2, max: 2.2, step: 0.05, fmt: 'dec2', tier: 'geavanceerd', type: 'schatting',
       help: 'Maatschappelijke kost van €1 extra belastinginkomsten. Belgische arbeidsbelasting wordt op 1,5–2,0 geschat; voor een gemengd pakket gebruiken we 1,5. Alleen relevant bij een resterend tekort.' },
-    { key: 'tau', label: 'DWL miljoenairsbijdrage', unit: 'per €', min: 0.10, max: 0.60, step: 0.01, fmt: 'dec2', tier: 'geavanceerd', type: 'schatting',
+    { key: 'tau', label: 'DWL miljonairsbijdrage', unit: 'per €', min: 0.10, max: 0.60, step: 0.01, fmt: 'dec2', tier: 'geavanceerd', type: 'schatting',
       help: 'Efficiëntieverlies per euro opbrengst van de vermogensbijdrage (ontwijking, gedrag, administratie). Literatuur: ruwweg 0,2–0,6 per euro; default 0,30.' },
     { key: 'careValue', label: 'Waarde van zorgbescherming', unit: '×', min: 1.0, max: 1.5, step: 0.01, fmt: 'dec2', tier: 'geavanceerd', type: 'normatief',
       help: 'Extra welvaartswaarde van €1 zorgbescherming bovenop de cash-transfer (verzekeringswaarde, gezondheidswinst, afnemend marginaal nut). Default 1,15×.' },
     { key: 'cD', label: 'Kosten per uitstelmaand', unit: '€ mrd/maand', min: 0.04, max: 0.25, step: 0.005, fmt: 'dec2', tier: 'geavanceerd', type: 'aanname',
       help: 'Overige maatschappelijke kost per maand uitstel: rente op extra schuld, spreadstijging en investeringsonzekerheid. Van Peteghem noemt €0,03 mrd/maand rente voor het volledige €10 mrd-pakket; wij rekenen breder.' },
     { key: 'Lfail', label: 'Faalverlies bij mislukking', unit: '€ mrd PV', min: 0.5, max: 5.0, step: 0.1, fmt: 'bn', tier: 'geavanceerd', type: 'aanname',
-      help: 'Verwachte welvaartskost als het sociale akkoord niet komt (verkiezingen, 12–18 maanden extra uitstel, hogere spread, mogelijk slechter pakket).' },
+      help: 'Verwachte welvaartskosten als het sociale akkoord niet komt (verkiezingen, 12–18 maanden extra uitstel, hogere spread, mogelijk slechter pakket).' },
     { key: 'rs', label: 'Sociale disconteringsvoet', unit: '%', min: 0.01, max: 0.04, step: 0.005, fmt: 'pct', tier: 'geavanceerd', type: 'normatief',
       help: 'Gebruikt om jaarlijkse stromen naar contante waarde te vertalen. Default 2% (FPB); band 1–4%.' },
     { key: 'T', label: 'Horizon', unit: 'jaar', min: 5, max: 15, step: 1, fmt: 'int', tier: 'geavanceerd', type: 'aanname',
